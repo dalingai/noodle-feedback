@@ -3,7 +3,7 @@
 This is a small, friendly space for people who read papers. Keep it that way:
 
 - Be respectful and assume good faith, toward other users, the maintainers and the authors of the papers being discussed.
-- Stay on topic: aireader, reading papers, and making both better.
+- Stay on topic: Noodle, reading papers, and making both better.
 - No harassment, personal attacks, discrimination, spam or advertising.
 - Don't post other people's personal information, or papers and material you don't have the right to share.
 
